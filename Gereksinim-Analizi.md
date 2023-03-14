@@ -1,22 +1,22 @@
 # Gereksinimler 
-1. Kayıt olma
-2. Oturum açma
-3. Arama
-4. Gönderi Paylaşma
-5. Gönderi düzenleme
-6. Gönderi silme
-7. Gönderiye yorum yapma
-8. Gönderiyi Beğenme
-9. Gönderilerini görüntüleme
-10. Beğendiklerini görüntüleme
-11. Takipçilerini/takip edilen görüntüleme
-12. Takip etme
-13. Radar
-14. Keşfet
-15. Hesap ayarları
-16. Gelen kutusu  - bloguna gelen sorular/yorumlar
-17. Profil ayarı
-18. Alıntılama
+1. Kayıt olma (Adil Umut Ünlü)
+2. Oturum açma (Adil Umut Ünlü)
+3. Arama (Adil Umut Ünlü)
+4. Gönderi Paylaşma (Adil Umut Ünlü)
+5. Gönderi düzenleme (Adil Umut Ünlü)
+6. Gönderi silme (Adil Umut Ünlü)
+7. Gönderiye yorum yapma (Ramazan Enes Çoban)
+8. Gönderiyi Beğenme (Ramazan Enes Çoban)
+9. Gönderilerini görüntüleme (Ramazan Enes Çoban)
+10. Beğendiklerini görüntüleme (Ramazan Enes Çoban)
+11. Takip edilen görüntüleme (Ramazan Enes Çoban)
+12. Takip etme (Ramazan Enes Çoban)
+13. Radar (Berk Şahutoğlu)
+14. Keşfet (Berk Şahutoğlu)
+15. Hesap ayarları (Berk Şahutoğlu)
+16. Gelen kutusu (Berk Şahutoğlu)
+17. Profil ayarı (Berk Şahutoğlu)
+18. Alıntılama (Berk Şahutoğlu)
 
 
 # Gereksinim Dağılımları
