@@ -23,3 +23,4 @@
 
 1. [Adil Umut Ünlü Gereksinimleri](https://github.com/SDU-Bilgisayar-Muhendisligi/tumblrclone/wiki/@Adil-Umut-Ünlü-Gereksinimler)
 2. [Berk Şahutoğlu Gereksinimleri](https://github.com/SDU-Bilgisayar-Muhendisligi/tumblrclone/wiki/@Berk-Şahutoğlu-Gereksinimler)
+3. [Ramazan Enes Çoban Gereksinimler](https://github.com/SDU-Bilgisayar-Muhendisligi/tumblrclone/wiki/@Ramazan-Enes-Çoban-Gereksinimler)
