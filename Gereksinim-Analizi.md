@@ -22,3 +22,4 @@
 # Gereksinim Dağılımları
 
 1. [Adil Umut Ünlü Gereksinimleri](https://github.com/SDU-Bilgisayar-Muhendisligi/tumblrclone/wiki/@Adil-Umut-Ünlü-Gereksinimler)
+2. [Berk Şahutoğlu Gereksinimleri](https://github.com/SDU-Bilgisayar-Muhendisligi/tumblrclone/wiki/@Berk-Şahutoğlu-Gereksinimler)
