@@ -20,3 +20,5 @@
 
 
 # Gereksinim Dağılımları
+
+[umut](https://github.com/SDU-Bilgisayar-Muhendisligi/tumblrclone/wiki/@Adil-Umut-Ünlü-Gereksinimler)
