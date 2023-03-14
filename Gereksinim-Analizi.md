@@ -1,1 +1,4 @@
 # Gereksinimler 
+
+
+# Gereksinim Dağılımları
