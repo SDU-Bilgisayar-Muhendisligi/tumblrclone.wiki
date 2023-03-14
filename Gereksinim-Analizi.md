@@ -12,11 +12,11 @@
 11. Takipçilerini/takip edilen görüntüleme
 12. Takip etme
 13. Radar
-14. keşfet
+14. Keşfet
 15. Hesap ayarları
 16. Gelen kutusu  - bloguna gelen sorular/yorumlar
-17. profil ayarı
-18. alıntılama
+17. Profil ayarı
+18. Alıntılama
 
 
 # Gereksinim Dağılımları
