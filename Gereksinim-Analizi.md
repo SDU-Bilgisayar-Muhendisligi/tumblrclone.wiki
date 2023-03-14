@@ -21,4 +21,4 @@
 
 # Gereksinim Dağılımları
 
-[umut](https://github.com/SDU-Bilgisayar-Muhendisligi/tumblrclone/wiki/@Adil-Umut-Ünlü-Gereksinimler)
+1. [Adil Umut Ünlü Gereksinimleri](https://github.com/SDU-Bilgisayar-Muhendisligi/tumblrclone/wiki/@Adil-Umut-Ünlü-Gereksinimler)
