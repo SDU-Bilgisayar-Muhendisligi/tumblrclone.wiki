@@ -1,2 +1,2 @@
 # PROJE PLANI
-![](C:\Users\Berk\Desktop\projeplani.png)
+![](C:\Users\Berk\Desktop\proje\projeplani.png)
