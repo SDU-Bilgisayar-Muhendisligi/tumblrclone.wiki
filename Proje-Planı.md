@@ -1,1 +1,2 @@
-![](https://prnt.sc/OOUOEkpFRfaQ)
+# PROJE PLANI
+![](C:\Users\Berk\Desktop\projeplani.png)
