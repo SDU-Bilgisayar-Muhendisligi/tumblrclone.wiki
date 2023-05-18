@@ -23,3 +23,9 @@
 6. Gönderiyi Beğenme
 
 [Video Linki](https://drive.google.com/file/d/1gM4Mmj_Q4toObsP8IciZiHtNK9eIGZeZ/view?usp=sharing)
+
+# Adil Umut Ünlü Tasarımlar
+1. Kayıt Olma
+2. Oturum Açma
+[Video Linki](https://drive.google.com/file/d/1szRDixMjp6_aJiJBbknHZHQD3_jbqLA_/view?usp=sharing)
+
