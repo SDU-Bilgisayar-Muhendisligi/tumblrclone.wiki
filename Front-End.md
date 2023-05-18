@@ -11,3 +11,5 @@
 4. Beğendiklerini görüntüleme ( /likes)
 5. Gönderilerini görüntüleme ( /user)
 6. Profil ayarı (/user /settings )
+
+[Video Linki](https://drive.google.com/file/d/1vTWPar2Op06XqUBMZF-a5Da8YCfOFhOk/view?usp=sharing)
