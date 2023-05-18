@@ -13,3 +13,9 @@
 6. Profil ayarı (/user /settings )
 
 [Video Linki](https://drive.google.com/file/d/1vTWPar2Op06XqUBMZF-a5Da8YCfOFhOk/view?usp=sharing)
+
+# Berk Şahutoğlu Tasarımlar
+1. Arama
+2. Radar
+3. Keşfet
+4. Gönderi Silme
