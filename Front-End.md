@@ -18,4 +18,7 @@
 1. Arama
 2. Radar
 3. Keşfet
-4. Gönderi Silme
+4. Gönderiyi Paylaş/Düzenle/Sil
+5. Gönderiye Yorum Yapma
+6. Gönderiyi Beğenme
+[Video Linki](https://drive.google.com/file/d/1gM4Mmj_Q4toObsP8IciZiHtNK9eIGZeZ/view?usp=sharing)
